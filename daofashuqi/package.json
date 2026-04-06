@@ -1,8 +1,0 @@
-{
-  "name": "daofashuqi",
-  "version": "1.0.0",
-  "description": "道法术器拆解器 - 认知分层框架",
-  "scripts": {
-    "start": "npx serve ."
-  }
-}
